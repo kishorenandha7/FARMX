@@ -1,0 +1,93 @@
+crop_type,weather,soil_type,fertilizer,companion_crop
+rice,sunny,lateritic,urea,groundnut
+mixed cropping,stable weather conditions,black,organic manure,finger millet
+vegetable,sunny,loamy,organic,lettuce
+cotton,extremely hot,clay,fym,groundnut
+other,cloudy,clay,fym,vegetables
+mixed crops,cloudy,alluvium,urea,paddy
+mixed,sunny,sandy,organic,sunflower
+fruit-vegetable,sunny,clay,organic,maize
+mixed,sunny,red,organic manure,green manure
+paddy,cloudy,clay loam,npk,vanilla
+millet,sunny,red,urea,pulses
+temperate,cloudy,red soil,urea,onion
+paddy,sunny,clay,urea,cotton
+mango,sunny,clay loam,urea,groundnut
+banana,sunny,clay loam,organic,turmeric
+sugarcane,sunny,clay,urea,onion
+coconut,sunny,sandy,organic,banana
+turmeric,cloudy,loamy,organic,ginger
+ginger,cloudy,loamy,organic,turmeric
+cashew,sunny,lateritic,organic,mango
+pepper,cloudy,loamy,organic,coffee
+coffee,cloudy,loamy,organic,pepper
+tea,cloudy,lateritic,organic,cardamom
+cardamom,cloudy,loamy,organic,tea
+rubber,sunny,lateritic,organic,pineapple
+pineapple,sunny,loamy,organic,rubber
+betel leaf,cloudy,loamy,organic,areca nut
+areca nut,cloudy,lateritic,organic,betel leaf
+vanilla,cloudy,loamy,organic,paddy
+maize,sunny,clay loam,urea,pulses
+pulses,sunny,red,urea,maize
+groundnut,sunny,sandy,organic,millet
+millet,sunny,red,urea,groundnut
+sunflower,sunny,sandy,organic,mixed
+cotton,hot,black,fym,groundnut
+jowar,sunny,clay,urea,pulses
+bajra,sunny,sandy,organic,millet
+ragi,sunny,red,urea,pulses
+wheat,sunny,clay loam,urea,gram
+gram,sunny,black,organic,wheat
+mustard,sunny,sandy,organic,mixed
+sesame,sunny,sandy,organic,mixed
+soybean,sunny,black,organic,mixed
+linseed,sunny,sandy,organic,mixed
+castor,sunny,sandy,organic,mixed
+niger,sunny,sandy,organic,mixed
+safflower,sunny,sandy,organic,mixed
+coriander,sunny,loamy,organic,vegetables
+fenugreek,sunny,loamy,organic,vegetables
+cumin,sunny,sandy,organic,mixed
+dill,sunny,loamy,organic,vegetables
+fennel,sunny,loamy,organic,vegetables
+ajwain,sunny,loamy,organic,vegetables
+garlic,sunny,loamy,organic,onion
+onion,sunny,loamy,organic,gar
+cereals,hot,red,urea,groundnut
+millet,overcast,sandy,manure,chilli
+paddy,normal,clay loam,organic,sugarcane
+medicinal plants,partly cloudy,saline,organic fertilizer,aloe vera
+paddy,sunny,black,organic manure,vegetables
+crops,mostly cloudy,alluvial soil,diammonium phosphate,watermelon
+millets,sunny,red soil,urea,mung bean
+cereals,clear sky,clay loam,organic,cowpea
+paddy,wet,clay,npk,groundnut
+rubber,clear,laterite soil,inorganic,cashew
+horticulture,cloudy,lateritic,dap,groundnut
+paddy,overcast,clay loam,organic,morning glory
+fruits,cloudy,clay loam,npk,not any
+rice,clear,black,npk,no
+crops,sunny,black,organic fertilizer,gram
+paddy,sunny,black soil,organic,cotton
+paddy,sunny,black soil,organic,cabbage
+mixed crops,cloudy,black soil,npk,groundnut
+oil seeds,climatically favorable,gravelly,organic,cumin
+cereals,cloudy,red,organic,groundnut
+areca nut,cloudy,laterite soil,organic manure,cassava
+yellow groundnut,cloudy,clay loam,mixed,chillies
+vegetables,sunny,loamy,urea,rice
+agriculture,clear,clay loam,inorganic,paddy
+mixed,cloudy,black soil,npk,pigeon pea
+paddy,clear,black soil,npk,none
+food grains and cash crops,cloudy,laterite soil,organic manure,groundnut
+seasonal crops,sunny,clay loam,chemical fertilizer,[1]
+cultivation,night cloudy,loamy,organic,agriculture
+paddy rice,rainy,black soil,urea,vegetables
+pulses,cloudy,black,other,vegetables
+rice,moderate rainfall,black,synthetic,cowpea
+paddy,cloudy,clay loam,urea,vegetables
+cereals,fine,black,npk,cotton
+dryland crops,hot and dry weather,red soil,"fym, npk urea, gypsum, neem cake & azospirillum",sunflower
+paddy,cloudy,laterite soil,organic,cowpea
+paddy,sunny,clay loam,organic,green manure
